@@ -10,7 +10,6 @@ import org.springframework.stereotype.Service;
 @Service
 public class CommentService {
 
-    private static final Log log = LogFactory.getLog(CommentService.class);
     private Logger logger = Logger.getLogger(CommentService.class.getName());
 
     public void publishComment(Comment comment){
